@@ -7,6 +7,8 @@ manifest:
   remotes:
     - name: ncs
       url-base: https://github.com/nrfconnect
+    - name: piotrkoziar
+      url-base: https://github.com/piotrkoziar
 
   group-filter:
     - -nrf-bm-internal
@@ -14,7 +16,8 @@ manifest:
   projects:
     - name: nrf
       repo-path: sdk-nrf
-      revision: a7e36dcbea5d835baea5e96ea80d0b7955e296fd
+      remote: piotrkoziar
+      revision: 4583557db4632f81a4711a5314ec0d2bb21bc95a
       import:
         name-allowlist:
           - cmsis_6
